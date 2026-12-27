@@ -61,39 +61,59 @@ TaskFlow was developed to strengthen backend development skills, focusing on RES
   
   To run the application locally, you will need:
   
-    -	.NET 10 SDK
-    -	SQL Server or SQL Server Express LocalDB
-    -	Entity Framework Core CLI tools
-    -	Git
-    
+    - .NET 10 SDK
+    - SQL Server or SQL Server Express LocalDB
+    - Entity Framework Core CLI tools
+    - Git
+  
   The default configuration uses SQL Server LocalDB on Windows.
-
-
-1. Clone the repository
-   
-  	git clone https://github.com/kevinBolanosC/TaskFlow.git 
-    cd TaskFlow
-   
-3. Restore dependencies
-
+  
+  ### 1. Clone the Repository
+  
+  ```bash
+  git clone https://github.com/kevinBolanosC/TaskFlow.git
+  cd TaskFlow
+  ```
+  
+  ### 2. Restore Dependencies
+  
+  ```bash
   dotnet restore
+  ```
   
-5. Configure the database
-
+  ### 3. Configure the Database
+  
   The default connection string is defined in:
-  TaskFlow API/appsettings.json
-  It uses a local SQL Server LocalDB instance.
-  Update the connection string if your SQL Server configuration differs.
-  For environments requiring credentials, use .NET User Secrets or environment variables rather than committing credentials to the repository.
-
-7. Apply database migrations
-   
-  dotnet ef database update --project "TaskFlow API" --startup-project "TaskFlow API"
   
-9. Run the application
-    
+  `TaskFlow API/appsettings.json`
+  
+  The application uses SQL Server LocalDB by default.
+  
+  Update the connection string if your SQL Server configuration differs.
+  
+  For environments requiring credentials, use .NET User Secrets or environment variables instead of committing sensitive information.
+  
+  ### 4. Apply Database Migrations
+  
+  ```bash
+  dotnet ef database update --project "TaskFlow API" --startup-project "TaskFlow API"
+  ```
+  
+  ### 5. Run the Application
+  
+  ```bash
   dotnet run --project "TaskFlow API" --launch-profile https
-  Open the application at: https://localhost:7021
+  ```
+  
+  Open your browser and navigate to:
+  
+  https://localhost:7021
+  
+  ### 6. Run the Tests
+  
+  ```bash
+  dotnet test
+  ```
 
 
 ## Testing
