@@ -39,6 +39,34 @@ TaskFlow was developed to strengthen backend development skills, focusing on RES
     -	Confirmation dialogs for destructive operations.
 
 
+## Tech Stack
+
+  **Backend**
+    - C# / ASP.NET Core (.NET 10)
+    - Entity Framework Core
+    - ASP.NET Core Identity
+    - RESTful APIs
+  
+  **Database**
+    - Microsoft SQL Server
+    - SQLite (integration testing)
+  
+  **Frontend**
+    - HTML5
+    - CSS3
+    - Vanilla JavaScript
+  
+  **Testing**
+    - xUnit
+    - ASP.NET Core WebApplicationFactory
+  
+  **Development Tools**
+    - Visual Studio
+    - Git / GitHub
+
+
+
+
 ## Architecture
 
   Controllers: Handle HTTP requests, responses, and authorization.
@@ -144,34 +172,34 @@ TaskFlow was developed to strengthen backend development skills, focusing on RES
   
   Create and manage projects, organize tasks, and track completion progress.
   
-   <img width="1276" height="698" alt="projects" src="https://github.com/user-attachments/assets/5c3beea2-2a48-4520-ad9d-0eef579782fa" />
+   ![Project Management](Screenshots/projects.png)
 
   ### Project Details
   
   Manage tasks within projects and track their completion status.
 
-  <img width="1277" height="695" alt="project" src="https://github.com/user-attachments/assets/d0867b7e-0d4c-48d1-a678-2d4bdb90377b" />
+ ![Project Details](Screenshots/project.png)
 
   ### Task Management
   
   Create, update, complete, and delete independent tasks.
 
-  <img width="1279" height="695" alt="tasks" src="https://github.com/user-attachments/assets/a14b9389-ae65-4919-b61d-a1f84b4610af" />
+  ![Task Management](Screenshots/tasks.png)
 
   ### Responsive Design
 
   TaskFlow provides a responsive interface for desktop and mobile devices.
 
-  <p align="center">
-    <img width="287" height="629" alt="mobile" src="https://github.com/user-attachments/assets/e17f2013-ed91-4574-8b36-baa17b784718" />
-    <img width="289" height="631" alt="mobile-form" src="https://github.com/user-attachments/assets/4984f5b9-58da-4dbf-9c88-fde10c54b65c" />
-  </p>
+<p align="center">
+  <img src="Screenshots/mobile.png" alt="Mobile View" width="280">
+  <img src="Screenshots/mobile-form.png" alt="Mobile Form" width="280">
+</p>
 
   
-Author
+## Author
 
-Kevin Bolaños Castro
+**Kevin Bolaños Castro**
 
 Software Engineer | C# & .NET Backend Development
 
-GitHub: kevinBolanosC
+[GitHub Profile](https://github.com/kevinBolanosC)
