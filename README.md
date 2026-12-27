@@ -8,61 +8,62 @@ TaskFlow was developed to strengthen backend development skills, focusing on RES
 
   ### Project Management
   
-    -	Create, view, update, and delete projects.
-    -	Associate tasks with projects.
-    -	View task completion statistics and project progress.
-    -	Prevent deletion of projects containing associated tasks.
-    -	Paginated project listings.
+  -	Create, view, update, and delete projects.
+  -	Associate tasks with projects.
+  -	View task completion statistics and project progress.
+  -	Prevent deletion of projects containing associated tasks.
+  -	Paginated project listings.
     
   ### Task Management
   
-    -	Create, view, update, and delete tasks.
-    -	Mark tasks as completed or pending.
-    -	Manage tasks associated with projects or independently.
-    -	Paginated task listings.
+  -	Create, view, update, and delete tasks.
+  -	Mark tasks as completed or pending.
+  -	Manage tasks associated with projects or independently.
+  -	Paginated task listings.
     
   ### Authentication and Security
   
-    -	User registration and authentication using ASP.NET Core Identity.
-    -	Cookie-based authentication for the web interface.
-    -	Protected pages and API endpoints.
-    -	User-specific data access and authorization.
-    -	Cross-Site Request Forgery (CSRF) protection.
-    -	Secure cookie configuration and session expiration.
+  -	User registration and authentication using ASP.NET Core Identity.
+  -	Cookie-based authentication for the web interface.
+  -	Protected pages and API endpoints.
+  -	User-specific data access and authorization.
+  -	Cross-Site Request Forgery (CSRF) protection.
+  -	Secure cookie configuration and session expiration.
     
   ### User Interface
   
-    -	Responsive layouts for desktop and mobile devices.
-    -	Reusable JavaScript components.
-    -	Interactive forms with client-side validation.
-    -	Server-side validation and error handling.
-    -	Confirmation dialogs for destructive operations.
+  -	Responsive layouts for desktop and mobile devices.
+  -	Reusable JavaScript components.
+  -	Interactive forms with client-side validation.
+  -	Server-side validation and error handling.
+  -	Confirmation dialogs for destructive operations.
 
 
 ## Tech Stack
 
   **Backend**
-    - C# / ASP.NET Core (.NET 10)
-    - Entity Framework Core
-    - ASP.NET Core Identity
-    - RESTful APIs
+  
+  - C# / ASP.NET Core (.NET 10)
+  - Entity Framework Core
+  - ASP.NET Core Identity
+  - RESTful APIs
   
   **Database**
-    - Microsoft SQL Server
-    - SQLite (integration testing)
+  - Microsoft SQL Server
+  - SQLite (integration testing)
   
   **Frontend**
-    - HTML5
-    - CSS3
-    - Vanilla JavaScript
+  - HTML5
+  - CSS3
+  - Vanilla JavaScript
   
   **Testing**
-    - xUnit
-    - ASP.NET Core WebApplicationFactory
+  - xUnit
+  - ASP.NET Core WebApplicationFactory
   
   **Development Tools**
-    - Visual Studio
-    - Git / GitHub
+  - Visual Studio
+  - Git / GitHub
 
 
 
@@ -89,10 +90,10 @@ TaskFlow was developed to strengthen backend development skills, focusing on RES
   
   To run the application locally, you will need:
   
-    - .NET 10 SDK
-    - SQL Server or SQL Server Express LocalDB
-    - Entity Framework Core CLI tools
-    - Git
+  - .NET 10 SDK
+  - SQL Server or SQL Server Express LocalDB
+  - Entity Framework Core CLI tools
+  - Git
   
   The default configuration uses SQL Server LocalDB on Windows.
   
@@ -151,12 +152,12 @@ TaskFlow was developed to strengthen backend development skills, focusing on RES
   
   The test suite covers:
   
-    -	Project and task CRUD operations.
-    -	Request validation and error responses.
-    -	Authentication requirements.
-    -	User-specific resource access.
-    -	Business rules and conflict handling.
-    -	CSRF protection.
+  -	Project and task CRUD operations.
+  -	Request validation and error responses.
+  -	Authentication requirements.
+  -	User-specific resource access.
+  -	Business rules and conflict handling.
+  -	CSRF protection.
     
   Run the tests from the repository root:  dotnet test
 
