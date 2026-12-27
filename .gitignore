@@ -1,0 +1,20 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Compilaciones .NET
+**/bin/
+**/obj/
+
+# Configuración local
+.env
+.env.*
+*.pfx
+*.key
+
+# Archivos temporales
+*.log
+*.tmp
