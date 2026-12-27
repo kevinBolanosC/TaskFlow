@@ -6,7 +6,7 @@ TaskFlow was developed to strengthen backend development skills, focusing on RES
 
 ## Features
 
-  ###Project Management
+  ### Project Management
   
     -	Create, view, update, and delete projects.
     -	Associate tasks with projects.
@@ -30,7 +30,7 @@ TaskFlow was developed to strengthen backend development skills, focusing on RES
     -	Cross-Site Request Forgery (CSRF) protection.
     -	Secure cookie configuration and session expiration.
     
-  ###User Interface
+  ### User Interface
   
     -	Responsive layouts for desktop and mobile devices.
     -	Reusable JavaScript components.
